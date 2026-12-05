@@ -2,7 +2,7 @@ aws_region                             = "ap-south-1"
 aws_profile                            = "dev-terraform"
 
 # ECR repository settings
-repository_name                        = "canteen-api"
+repository_name                        = "261100610023"
 image_tag_mutability                   = "IMMUTABLE"
 image_tag_mutability_exclusion_filters = []
 scan_on_push                           = true
